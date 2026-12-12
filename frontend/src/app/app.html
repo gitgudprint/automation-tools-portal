@@ -1,0 +1,14 @@
+<nav class="topbar">
+  <a class="brand" routerLink="/tools">Automation Tools Portal</a>
+  <span class="spacer"></span>
+  @if (auth.isLoggedIn()) {
+    <span class="user">{{ auth.username() }} ({{ auth.role() }})</span>
+    <button class="link" (click)="logout()">Logout</button>
+  } @else {
+    <a routerLink="/login">Login</a>
+  }
+</nav>
+
+<main>
+  <router-outlet />
+</main>

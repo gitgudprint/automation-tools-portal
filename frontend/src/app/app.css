@@ -1,0 +1,33 @@
+.topbar {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 24px;
+  background: #1f3a5f;
+  color: #fff;
+}
+
+.topbar a,
+.topbar .link {
+  color: #fff;
+}
+
+.brand {
+  font-weight: 600;
+  font-size: 18px;
+  text-decoration: none;
+}
+
+.spacer {
+  flex: 1;
+}
+
+.user {
+  opacity: 0.85;
+}
+
+main {
+  max-width: 960px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
